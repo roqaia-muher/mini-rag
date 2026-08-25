@@ -143,3 +143,6 @@ cython_debug/
 # IDEs and editors
 .vscode/
 .idea/
+*.sh
+Miniconda3-*
+Miniconda3-latest-Linux-x86_64.sh
